@@ -35,6 +35,8 @@ Madell Technology Corporation
 
 LCM1602C
 
+[Data sheet](http://www.ntscope.com/LCD1602C.html).
+
 ### Pins
 	1 – VSS.  Ground for logic.
 	2 – VDD.  Power supply for logic.
