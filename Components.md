@@ -8,7 +8,7 @@
 ### Manufacturer and Part
 Arduino AG
 
-Arduino Uno R3, USB connector, Arduino IDE
+Arduino Uno R3, USB connector, Arduino IDE: ~20 USD
 
 [Official Website](https://www.arduino.cc/)
 
@@ -17,7 +17,7 @@ Arduino Uno R3, USB connector, Arduino IDE
 ### Description
 Circuit board for providing synchronous serial communication to and from and provide power to a MicroSD storage device
 ### Manufacturer and Part
-Manufacturer and part number unavailable.  A part similar to the one used is available at [GearBest.com](http://www.gearbest.com/other-accessories/pp_218078.html?currency=USD&vip=760238&gclid=CjwKEAjwqZ7GBRC1srKSv9TV_iwSJADKTjaDA2gLMeNo7ahry6MWH27X2wK7qTv0qtd5IfVghoR9CxoCYBLw_wcB).
+Manufacturer and part number unavailable.  A part similar to the one used is available at [GearBest.com](http://www.gearbest.com/other-accessories/pp_218078.html?currency=USD&vip=760238&gclid=CjwKEAjwqZ7GBRC1srKSv9TV_iwSJADKTjaDA2gLMeNo7ahry6MWH27X2wK7qTv0qtd5IfVghoR9CxoCYBLw_wcB): 1~2 USD
 
 ### Pins
 	CS – Chip Select.  Essentially an “access-enable” switch.  One state (usually active-low) means the chip will receive and respond to the signals coming from MOSI.  Otherwise, it ignores all signals at the input pins.  Useful when dealing with multiple chips, this means only a single MOSI, MISO and SCK can be used to communicate with multiple chips, by
@@ -33,7 +33,7 @@ LCD module with 2 rows of 16 characters
 ### Manufacturer and Part
 Madell Technology Corporation
 
-LCM1602C
+LCM1602C: 8~20 USD
 
 [Data sheet](http://www.ntscope.com/LCD1602C.html).
 
