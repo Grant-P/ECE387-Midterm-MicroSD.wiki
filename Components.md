@@ -56,7 +56,7 @@ Pins are numbered from left to right, looking at the module as shown in the abov
 
 1 x 10 kΩ resistor
 
-1 x 330 Ω resistor
+1 x 220 Ω resistor
 
 1 x push button switch
 
