@@ -43,4 +43,4 @@ After the code has been uploaded and power has been provided, the LCD module sho
 
 Rotate Potentiometer 2, and you should see the character displayed in the second row advance through the alphabet.  Press the button switch to confirm the character you currently have selected and advance the cursor to the next letter.  In its current configuration, lowercase letters a-z, "0", "1", "-",  and "_" are available to select.  The "<" character acts as a backspace, and the "E" acts as an enter and submits the line of text you have entered.
 
-On confirming the "E" or the character limit of 16, the Arduino will save your text and create a .txt file on the MicroSD with that name.  It will then reset all local values, and allow you to repeat the process with a new file.
+On confirming the "E" or reaching the character limit of 16, the Arduino will save your text and create a .txt file on the MicroSD with that name.  It will then reset all local values, and allow you to repeat the process with a new file.
