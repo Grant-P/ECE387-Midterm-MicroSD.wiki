@@ -38,6 +38,7 @@ LCM1602C: 8~20 USD
 [Data sheet](http://www.ntscope.com/LCD1602C.html).
 
 ### Pins
+Pins are numbered from left to right, looking at the module as shown in the above image (Looking at the side with the display and rotating to place the pins in the upper left).
 	1 – VSS.  Ground for logic.
 	2 – VDD.  Power supply for logic.
 	3 – VO.  Power supply for LCD Drive.
